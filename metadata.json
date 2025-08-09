@@ -1,0 +1,5 @@
+{
+  "name": "Línea de Tiempo del Libro de Números",
+  "description": "Una línea de tiempo interactiva y moderna que explora los eventos clave del libro de Números de la Biblia, generada con la ayuda de la API de Gemini.",
+  "requestFramePermissions": []
+}
