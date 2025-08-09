@@ -5,31 +5,17 @@
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Línea de Tiempo: Libro de Números</title>
-    <script src="https://cdn.tailwindcss.com"></script>
-    <style>
-      /* Custom scrollbar for a more modern look */
-      ::-webkit-scrollbar {
-        width: 8px;
-        height: 8px;
-      }
-      ::-webkit-scrollbar-track {
-        background: #27272a; /* zinc-800 */
-      }
-      ::-webkit-scrollbar-thumb {
-        background: #52525b; /* zinc-600 */
-        border-radius: 10px;
-      }
-      ::-webkit-scrollbar-thumb:hover {
-        background: #71717a; /* zinc-500 */
-      }
-    </style>
+    <meta name="description" content="Una línea de tiempo interactiva y moderna que explora los eventos clave del libro de Números de la Biblia, generada con la ayuda de la API de Gemini.">
   <script type="importmap">
 {
   "imports": {
+    "react": "https://esm.sh/react@^19.1.1",
     "react-dom/": "https://esm.sh/react-dom@^19.1.1/",
     "react/": "https://esm.sh/react@^19.1.1/",
-    "react": "https://esm.sh/react@^19.1.1",
-    "@google/genai": "https://esm.sh/@google/genai@^1.13.0"
+    "@google/genai": "https://esm.sh/@google/genai@^1.13.0",
+    "vite": "https://esm.sh/vite@^7.1.1",
+    "@vitejs/plugin-react": "https://esm.sh/@vitejs/plugin-react@^5.0.0",
+    "@netlify/functions": "https://esm.sh/@netlify/functions@^4.2.1"
   }
 }
 </script>
@@ -37,6 +23,7 @@
 </head>
   <body class="bg-zinc-900 text-zinc-200 antialiased">
     <div id="root"></div>
-    <script type="module" src="/index.tsx"></script>
-  </body>
+    <script type="module" src="/src/index.tsx"></script>
+  <script type="module" src="/index.tsx"></script>
+</body>
 </html>
